@@ -1,6 +1,0 @@
-Customer: {'id': '103', 'name': 'Kumar', 'email': '', 'age': '30'}
-Errors: Missing email
-
-Customer: {'id': '104', 'name': 'Divya', 'email': 'divya@example.com', 'age': 'invalid'}
-Errors: Invalid age
-

@@ -3,8 +3,10 @@ import json
 import logging
 from pathlib import Path
 
+LOG_DIR = Path("Mini capstone\\Data Cleaning-01")
+LOG_DIR.mkdir(parents=True, exist_ok=True)
 logging.basicConfig(
-    filename="application.log",
+    filename=LOG_DIR / "application.log",
     level=logging.ERROR,
     format="%(asctime)s - %(levelname)s - %(message)s",
 )
@@ -83,5 +85,5 @@ class CustomerCleaner:
 
 
 if __name__ == "__main__":
-    cleaner = CustomerCleaner("Mini capstone/Data Cleaning/customer.csv")
+    cleaner = CustomerCleaner("Mini capstone\\Data Cleaning-01\\customer.csv")
     cleaner.run()
