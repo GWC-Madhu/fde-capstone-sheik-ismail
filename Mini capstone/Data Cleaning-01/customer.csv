@@ -1,7 +1,0 @@
-id,name,email,age
-101,Arun,arun@example.com,25
-102,Priya,priya@example.com,28
-103,Kumar,,30
-104,Divya,divya@example.com,invalid
-105,Ravi,ravi@example.com,32
-106,John,john@example.com,-5
